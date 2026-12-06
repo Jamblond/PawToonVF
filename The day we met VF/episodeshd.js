@@ -31,7 +31,7 @@ const episodes = [
     text: "Page 27",
     description: 'The day we met chaptre 2 Page 27',
     preview: '../day.png',
-    url: ['p27FR.png'],
+    url: ['02-27.png'],
     multi: false
     },
     {
@@ -39,7 +39,7 @@ const episodes = [
     text: "Page 26",
     description: 'The day we met chaptre 2 Page 26',
     preview: '../day.png',
-    url: ['p26FR.png'],
+    url: ['02-26.png'],
     multi: false
     },
     {
