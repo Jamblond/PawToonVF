@@ -16,7 +16,7 @@ const episodes = [
     multi: false
     },
     //{ value: '', text: '/\\ Saison 3 /\\', description: 'The day we met Chapitre 3', disabled: true }, 
-    { value: '', text: '/\\ Chapitre 2 /\\', description: 'The day we met Chapitre 3', disabled: true }, 
+    { value: '', text: '/\\ Chapitre 3 /\\', description: 'The day we met Chapitre 3', disabled: true }, 
     {
     value: '29.png',
     text: "Page 29",
