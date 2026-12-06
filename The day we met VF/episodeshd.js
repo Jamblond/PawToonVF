@@ -18,19 +18,19 @@ const episodes = [
     multi: false
     },
     {
-    value: '27.png',
+    value: 'p27FR.png',
     text: "Page 27",
     description: 'The day we met chaptre 2 Page 27',
     preview: '../day.png',
-    url: ['02-27.png'],
+    url: ['p27FR.png'],
     multi: false
     },
     {
-    value: '26.png',
+    value: 'p26FR.png',
     text: "Page 26",
     description: 'The day we met chaptre 2 Page 26',
     preview: '../day.png',
-    url: ['02-26.png'],
+    url: ['p26FR.png'],
     multi: false
     },
     {
@@ -57,14 +57,14 @@ const episodes = [
     url: ['02-23.png'],
     multi: false
     },
-    // {
-    // value: '22.png',
-    // text: "Page 22",
-    // description: 'The day we met chaptre 2 Page 22',
-    // preview: '../day.png',
-    // url: ['02-22.png'],
-    // multi: false
-    // },
+    {
+    value: '02-22.png',
+    text: "Page 22",
+    description: 'The day we met chaptre 2 Page 22',
+    preview: '../day.png',
+    url: ['02-22.png'],
+    multi: false
+    },
     {
     value: '21.png',
     text: "Page 21",
