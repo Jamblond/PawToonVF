@@ -1,5 +1,14 @@
 const episodes = [
-    //{ value: '', text: '/\\ Saison 3 /\\', description: 'The day we met Chapitre 2', disabled: true }, 
+    {
+    value: '03-35.png',
+    text: "Ẽpilogue",
+    description: 'The day we met chaptre 3 épilogue',
+    preview: '../day.png',
+    url: ['03-35.png'],
+    multi: false
+    },
+    
+    { value: '', text: '/\\ Saison 3 /\\', description: 'The day we met Chapitre 3', disabled: true }, 
     
     {
     value: '29.png',
