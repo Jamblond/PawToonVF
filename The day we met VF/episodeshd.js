@@ -245,7 +245,7 @@ const episodes = [
     value: '1.jpg',
     text: "Page 1",
     description: 'The day we met chaptre 2 Page 1',
-    preview: 'preview/Chap2/02-01 preview.png',
+    preview: 'preview/Chap2/02-01 preview.jpg',
     url: ['02-01.jpg'],
     multi: false
     },
