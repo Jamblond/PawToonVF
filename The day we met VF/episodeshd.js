@@ -21,7 +21,7 @@ const episodes = [
     value: '29.png',
     text: "Page 29",
     description: 'The day we met chaptre 2 Page 29',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-029 preview.png',
     url: ['02-29.png'],
     multi: false
     },
@@ -29,7 +29,7 @@ const episodes = [
     value: '28.png',
     text: "Page 28",
     description: 'The day we met chaptre 2 Page 28',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-028 preview.png',
     url: ['02-28.png'],
     multi: false
     },
@@ -37,7 +37,7 @@ const episodes = [
     value: 'p27FR.png',
     text: "Page 27",
     description: 'The day we met chaptre 2 Page 27',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-027 preview.png',
     url: ['02-27.png'],
     multi: false
     },
@@ -45,7 +45,7 @@ const episodes = [
     value: 'p26FR.png',
     text: "Page 26",
     description: 'The day we met chaptre 2 Page 26',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-026 preview.png',
     url: ['02-26.png'],
     multi: false
     },
@@ -53,7 +53,7 @@ const episodes = [
     value: '25.png',
     text: "Page 25",
     description: 'The day we met chaptre 2 Page 25',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-025 preview.png',
     url: ['02-25.png'],
     multi: false
     },
@@ -61,7 +61,7 @@ const episodes = [
     value: '24.png',
     text: "Page 24",
     description: 'The day we met chaptre 2 Page 24',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-024 preview.png',
     url: ['02-24.png'],
     multi: false
      },
@@ -69,7 +69,7 @@ const episodes = [
     value: '23.png',
     text: "Page 23",
     description: 'The day we met chaptre 2 Page 23',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-023 preview.png',
     url: ['02-23.png'],
     multi: false
     },
@@ -77,7 +77,7 @@ const episodes = [
     value: '22.png',
     text: "Page 22",
     description: 'The day we met chaptre 2 Page 22',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-022 preview.png',
     url: ['02-22.png'],
     multi: false
     },
@@ -85,7 +85,7 @@ const episodes = [
     value: '21.png',
     text: "Page 21",
     description: 'The day we met chaptre 2 Page 21',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-021 preview.png',
     url: ['02-21.png'],
     multi: false
     },    
@@ -93,7 +93,7 @@ const episodes = [
     value: '20.png',
     text: "Page 20",
     description: 'The day we met chaptre 2 Page 20',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-020 preview.png',
     url: ['02-020.png'],
     multi: false
     },
@@ -101,7 +101,7 @@ const episodes = [
     value: '19.png',
     text: "Page 19",
     description: 'The day we met chaptre 2 Page 19',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-019 preview.png',
     url: ['02-019.png'],
     multi: false
     },
@@ -109,7 +109,7 @@ const episodes = [
     value: '18.png',
     text: "Page 18",
     description: 'The day we met chaptre 2 Page 18',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-018 preview.png',
     url: ['02-018.png'],
     multi: false
     },
@@ -117,7 +117,7 @@ const episodes = [
     value: '17.png',
     text: "Page 17",
     description: 'The day we met chaptre 2 Page 17',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-017 preview.png',
     url: ['02-017.png'],
     multi: false
     },
@@ -125,7 +125,7 @@ const episodes = [
     value: '16.png',
     text: "Page 16",
     description: 'The day we met chaptre 2 Page 16',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-016 preview.png',
     url: ['02-016.png'],
     multi: false
     },
@@ -133,7 +133,7 @@ const episodes = [
     value: '15.png',
     text: "Page 15",
     description: 'The day we met chaptre 2 Page 15',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-015 preview.png',
     url: ['02-015.png'],
     multi: false
     },
@@ -141,7 +141,7 @@ const episodes = [
     value: '14.png',
     text: "Page 14",
     description: 'The day we met chaptre 2 Page 14',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-014 preview.png',
     url: ['02-014.png'],
     multi: false
     },
@@ -149,7 +149,7 @@ const episodes = [
     value: '13.png',
     text: "Page 13",
     description: 'The day we met chaptre 2 Page 13',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-013 preview.png',
     url: ['02-013.png'],
     multi: false
     },
@@ -157,7 +157,7 @@ const episodes = [
     value: '12.png',
     text: "Page 12",
     description: 'The day we met chaptre 2 Page 12',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-012 preview.png',
     url: ['02-012.png'],
     multi: false
     },
@@ -165,7 +165,7 @@ const episodes = [
     value: '11.png',
     text: "Page 11",
     description: 'The day we met chaptre 2 Page 11',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-011 preview.png',
     url: ['02-011.png'],
     multi: false
     },
@@ -173,7 +173,7 @@ const episodes = [
     value: '10.png',
     text: "Page 10",
     description: 'The day we met chaptre 2 Page 10',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-010 preview.png',
     url: ['02-010.png'],
     multi: false
     },
@@ -181,7 +181,7 @@ const episodes = [
     value: '9.png',
     text: "Page 9",
     description: 'The day we met chaptre 2 Page 9',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-09 preview.png',
     url: ['02-09.png'],
     multi: false
     },
@@ -189,7 +189,7 @@ const episodes = [
     value: '8.png',
     text: "Page 8",
     description: 'The day we met chaptre 2 Page 8',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-08 preview.png',
     url: ['02-08.png'],
     multi: false
     },
@@ -197,7 +197,7 @@ const episodes = [
     value: '7.png',
     text: "Page 7",
     description: 'The day we met chaptre 2 Page 7',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-07 preview.png',
     url: ['02-07.png'],
     multi: false
     },
@@ -205,7 +205,7 @@ const episodes = [
     value: '6.png',
     text: "Page 6",
     description: 'The day we met chaptre 2 Page 6',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-06 preview.png',
     url: ['02-06.png'],
     multi: false
     },
@@ -213,7 +213,7 @@ const episodes = [
     value: '5.png',
     text: "Page 5",
     description: 'The day we met chaptre 2 Page 5',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-05 preview.png',
     url: ['02-05.png'],
     multi: false
     },
@@ -221,7 +221,7 @@ const episodes = [
     value: '4.png',
     text: "Page 4",
     description: 'The day we met chaptre 2 Page 4',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-04 preview.png',
     url: ['02-04.png'],
     multi: false
     },
@@ -229,7 +229,7 @@ const episodes = [
     value: '3.png',
     text: "Page 3",
     description: 'The day we met chaptre 2 Page 3',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-03 preview.png',
     url: ['02-03.png'],
     multi: false
     },
@@ -237,7 +237,7 @@ const episodes = [
     value: '2.png',
     text: "Page 2",
     description: 'The day we met chaptre 2 Page 2',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-02 preview.png',
     url: ['02-02.png'],
     multi: false
     },
@@ -245,7 +245,7 @@ const episodes = [
     value: '1.jpg',
     text: "Page 1",
     description: 'The day we met chaptre 2 Page 1',
-    preview: '../day.png',
+    preview: 'preview/Chap2/02-01 preview.png',
     url: ['02-01.jpg'],
     multi: false
     },
