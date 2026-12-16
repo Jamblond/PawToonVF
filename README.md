@@ -9,7 +9,7 @@ Traducteur de [The day we met](http://pawtoon.fr/The_day_we_met_VF) avec Aslaue
 <img width="256" height="256" alt="Photo de profil Aki (issue de la série...)" src="https://github.com/user-attachments/assets/3b109613-cff4-41d8-b6ee-4330ac0f725d" />
 
 ### - Aslaue
-Traducteur de [The day we met](http://pawtoon.fr/The_day_we_met_VF) avec Aslaue
+Traducteur de [The day we met](http://pawtoon.fr/The_day_we_met_VF) avec Aki
 > A rejoins le projet en Octobre 2026
 
 
@@ -18,7 +18,7 @@ Traducteur de I Think I Like [ithinkilikeyou.fr](https://ithinkilikeyou.fr), dé
 
 
 ### - Jamblond
-> Créateur, administrateur, développeur, modérateur, Community Manager, traducteur et boulle de poile à tout faire :3
+> Créateur, administrateur, développeur, modérateur, Community Manager, traducteur et boule de poile à tout faire :3
 
 [Me contacter sur Telegram](t.me/Jamblondletaidum)
 
@@ -29,7 +29,7 @@ Traducteur de I Think I Like [ithinkilikeyou.fr](https://ithinkilikeyou.fr), dé
 - **📌 [Telegram ](https://t.me/Pawtoon)** (Application sur laquelle nous sommes le plus actif)
 <img width="128" height="128" alt="Telegram_logo_old_png" src="https://github.com/user-attachments/assets/cd91bcf1-35e5-4e37-810c-65a2bbe891ac" />
 
-- **Buesky**
+- **Bluesky**
 - **DeviantArt**
 - **Serveur Discord officiel**
 - **FurAffinity**
