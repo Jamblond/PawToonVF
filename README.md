@@ -30,7 +30,9 @@ Créateur, administrateur, développeur, modérateur, Community Manager, traduct
 
 ## Liens vers nos réseaux :
 - **📌 [Telegram ](https://t.me/Pawtoon)** (Application sur laquelle nous sommes le plus actif)
-<img width="128" height="128" alt="Telegram_logo_old_png" src="https://github.com/user-attachments/assets/cd91bcf1-35e5-4e37-810c-65a2bbe891ac" />
+<a href="https://t.me/Pawtoon">
+  <img width="128" height="128" alt="Telegram_logo_old_png" src="https://github.com/user-attachments/assets/cd91bcf1-35e5-4e37-810c-65a2bbe891ac" />
+</a>
 
 - **Bluesky**
 - **DeviantArt**
