@@ -23,7 +23,7 @@ Traducteur de I Think I Like [ithinkilikeyou.fr](https://ithinkilikeyou.fr), dé
 ### - Jamblond
 Créateur, administrateur, développeur, modérateur, Community Manager, traducteur et boule de poils à tout faire :3
 
-[Me contacter sur Telegram](t.me/Jamblondletaidum)
+[Me contacter sur Telegram](https://t.me/Jamblondletaidum)
 
 <img width="256" height="256" alt="Jamblondletaidum" src="https://github.com/user-attachments/assets/361b7ad5-2258-476b-9fb7-f27ae610e8e6" />
 
