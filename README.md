@@ -43,6 +43,7 @@ Créateur, administrateur, développeur, modérateur, Community Manager, traduct
 - **SoFurry**
 - **Twitter (/x)**
 - **Weasyl**
+- **Webtoons**
 - Instagram ***Bientôt abandonné !***
 
 ## Prochaines publications :
