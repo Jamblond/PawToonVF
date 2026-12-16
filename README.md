@@ -1,8 +1,10 @@
 # PawToonVF
 
 ## Traducteurs :
-### - Aki [TikTok](https://tiktok.com/@arcvoyage5233)
+### - Aki
 Traducteur de [The day we met](http://pawtoon.fr/The_day_we_met_VF) avec Aslaue
+
+[@arcvoyage5233 sur TikTok](https://tiktok.com/@arcvoyage5233)
 > `A rejoins le projet en Octobre 2026`
 <img width="256" height="256" alt="Photo de profil Aki (issue de la série...)" src="https://github.com/user-attachments/assets/3b109613-cff4-41d8-b6ee-4330ac0f725d" />
 
@@ -10,12 +12,15 @@ Traducteur de [The day we met](http://pawtoon.fr/The_day_we_met_VF) avec Aslaue
 Traducteur de [The day we met](http://pawtoon.fr/The_day_we_met_VF) avec Aslaue
 > A rejoins le projet en Octobre 2026
 
+
 ### - CuterKisser
 Traducteur de I Think I Like [ithinkilikeyou.fr](https://ithinkilikeyou.fr), développeur
 
-### - Jamblond [Telegram](t.me/Jamblondletaidum)
 
+### - Jamblond
 > Créateur, administrateur, développeur, modérateur, Community Manager, traducteur et boulle de poile à tout faire :3
+
+[Me contacter sur Telegram](t.me/Jamblondletaidum)
 
 <img width="256" height="256" alt="Jamblondletaidum" src="https://github.com/user-attachments/assets/361b7ad5-2258-476b-9fb7-f27ae610e8e6" />
 
@@ -37,10 +42,11 @@ Traducteur de I Think I Like [ithinkilikeyou.fr](https://ithinkilikeyou.fr), dé
 
 ## Prochaines publications :
 
+
 ## Contribuer au projet Pawtoon :
 `[TODO: Compléter + de détails]`
-
 Disposer d'un compte **[GitHub](https://github.com/signup)**
+
 
 ### Rôles disponibles :
 - Traduction
