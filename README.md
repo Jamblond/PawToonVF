@@ -10,15 +10,18 @@ Traducteur de [The day we met](http://pawtoon.fr/The_day_we_met_VF) avec Aslaue
 
 ### - Aslaue
 Traducteur de [The day we met](http://pawtoon.fr/The_day_we_met_VF) avec Aki
-> A rejoins le projet en Octobre 2026
+> `A rejoins le projet en Octobre 2026`
+<img width="256" height="256" alt="Photo de profil Aslaue" src="https://github.com/user-attachments/assets/a6310b46-1dc5-4234-ba10-c65d2ac09393" />
 
 
 ### - CuterKisser
-Traducteur de I Think I Like [ithinkilikeyou.fr](https://ithinkilikeyou.fr), développeur
+Traducteur de I Think I Like [ithinkilikeyou.fr](https://ithinkilikeyou.fr), développeur de l'interface (design) Pawtoon.fr
+
+<img width="256" height="256" alt="Photo de profil CuterKisser" src="https://github.com/user-attachments/assets/e29fcf92-26bb-480f-8849-511084243429" />
 
 
 ### - Jamblond
-> Créateur, administrateur, développeur, modérateur, Community Manager, traducteur et boule de poils à tout faire :3
+Créateur, administrateur, développeur, modérateur, Community Manager, traducteur et boule de poils à tout faire :3
 
 [Me contacter sur Telegram](t.me/Jamblondletaidum)
 
