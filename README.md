@@ -37,7 +37,7 @@ Créateur, administrateur, développeur, modérateur, Community Manager, traduct
 - **Bluesky**
 - **DeviantArt**
 - **Serveur Discord officiel**
-- **FurAffinity**
+- **[FurAffinity](https://www.furaffinty.net/journals/jamblond)**
 - **FurryNetwork**
 - **Mastodon**
 - **SoFurry**
@@ -60,5 +60,9 @@ Disposer d'un compte **[GitHub](https://github.com/signup)**
 - Relecture,
 - modération/admin,
 - Un autre rôle ??
+
+### Prochaines mises à jour/TODO :
+- Ajouter un aperçu (courte description affiché sous le lien) pour chaque série avec la balise HTML " `<meta>`
+- Donner un code couleur aux séries en fonction de leurs traductions
 
 > <sub>**Serveurs fournis par GitHub**</sub>
