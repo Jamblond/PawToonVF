@@ -1,4 +1,4 @@
-# Collection: Vaal and Phin by QuaverNSFW
+# Collection: Vaal and Phin
 
 ## [Artiste : QuaverNSFW](https://e926.net/pools/57973)
 
