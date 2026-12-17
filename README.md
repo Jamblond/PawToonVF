@@ -37,7 +37,7 @@ Créateur, administrateur, développeur, modérateur, Community Manager, traduct
 - **Bluesky**
 - **DeviantArt**
 - **Serveur Discord officiel**
-- **[FurAffinity](https://www.furaffinty.net/journals/jamblond)**
+- **[FurAffinity](https://www.furaffinity.net/journals/jamblond)**
 - **FurryNetwork**
 - **Mastodon**
 - **SoFurry**
