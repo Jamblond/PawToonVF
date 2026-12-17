@@ -1,1 +1,311 @@
-<h1>Hello wolrd</h1>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PawToon - Comics Furry en Français - Maintenance en cours !</title>
+  <meta name="description" content="Comics Furry Anglais traduits en Français par la communauté. https://pawtoon.fr">
+
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="theme-neon.css" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+  <style>
+    /* === STICKY FOOTER === */
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    main {
+      flex: 1;
+    }
+
+    /* === HEADER RESPONSIVE === */
+    header {
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem;
+      gap: 1rem;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(1.5rem, 4vw, 2.5rem);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: flex-end;
+    }
+
+    nav a {
+      padding: 0.6rem 1rem;
+      font-size: clamp(0.9rem, 2vw, 1rem);
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+    }
+
+    /* === GRID LAYOUT - MOBILE FIRST === */
+    .comics-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(1rem, 4vw, 2rem);
+      padding: clamp(1.5rem, 5vw, 2.5rem);
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    /* === COMIC CARD RESPONSIVE === */
+    .comic-card {
+      background: #2a5a9b;
+      border: 3px solid rgba(56,243,255,.4);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: all .3s ease;
+      box-shadow: 0 8px 25px rgba(0,0,0,.4);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .comic-card:hover {
+      transform: translateY(-10px);
+      border-color: var(--c-pink);
+      box-shadow: 0 0 30px rgba(255,101,247,.4);
+    }
+
+    .comic-card:active {
+      transform: translateY(-5px);
+    }
+
+    .comic-card img {
+      width: 100%;
+      aspect-ratio: 1 / 1.12;
+      object-fit: contain;
+      background: #1e2a4a;
+      display: block;
+      padding: clamp(0.75rem, 2vw, 1rem);
+    }
+
+    .comic-info {
+      padding: clamp(0.75rem, 2vw, 1.25rem);
+      text-align: center;
+      background: rgba(0,0,0,.25);
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .comic-title {
+      font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+      font-weight: 700;
+      margin: 0.25rem 0 0.4rem;
+      color: #fff;
+      line-height: 1.3;
+    }
+
+    .comic-subtitle {
+      font-size: clamp(0.85rem, 2vw, 1rem);
+      color: var(--c-pink);
+      opacity: 0.95;
+      line-height: 1.4;
+    }
+
+    /* === FOOTER RESPONSIVE === */
+    footer {
+      width: 100%;
+      box-sizing: border-box;
+      padding: clamp(1rem, 3vw, 2rem);
+      text-align: center;
+    }
+
+    footer small {
+      font-size: clamp(0.75rem, 1.5vw, 0.9rem);
+      line-height: 1.5;
+    }
+
+    /* === TABLET BREAKPOINT (600px) === */
+    @media (min-width: 600px) {
+      .comics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* === TABLET BREAKPOINT (768px) === */
+    @media (min-width: 768px) {
+      .comics-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      nav {
+        width: auto;
+        justify-content: flex-end;
+      }
+
+      .header-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    /* === DESKTOP BREAKPOINT (1024px) === */
+    @media (min-width: 1024px) {
+      .comics-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>PawToonFR - Comics Furry traduits en Français Maintenance en cours !</h1>
+      </div>
+      <nav>
+        <a href="https://discord.gg/QubjngQPgf" target="_blank">Discord</a><a href="https://t.me/jamblondletaidum" target="_blank">Participer</a><a href="https://t.me/s/Pawtoon" target="_blank">Blog</a><a href="https://github.com/Jamblond/PawToonVF/blob/main/README.md" target="_blank">À propos de Pawtoon.fr</a>
+      </nav>
+    </div>
+  </header>
+
+<!--Message de maintenance s'active/se désactive ici-->
+  <p style="background-color:#ffbb02;">Une mise à jour du contenu du serveur est en cours, certains liens
+  peuvent ne plus fonctionner pour une courte durée.
+  <br>Fin de la mise à jour : Vendredi 17 Décembre 2026, 16h00 UTC Paris</br>
+<br>Merci pour votre compréhension.
+<br>- Jamblond (administrateur Pawtoon.fr)</br></br></p>
+  
+  <main>
+    <div class="comics-grid" id="comics-grid"></div>
+  </main>
+
+  <footer><small>© 2025–2027 CuterKisser. Tous droits réservés. Template utilisé sous licence personnelle accordée uniquement à <a href="https://github.com/Jamblond/PawToonVF#--jamblond">Jamblond. À propos du projet.</a></small></footer>
+<!-- Vous ne trouverez pas de traces d'Half-Life 3 (ni de de GTA VI) ici. Il s'agit des épisodes affichés sur la page d'accueil.-->
+<!-- *Edit: Zut la blague de "we got ... before GTA VI" ne marche plus, :_( -->
+<!--Pourquoi je raconte ma vie dans les commentaires des fichiers de config de mes projets ?-->
+<!--Pour "archiver" (cacher) un épisode de la page d'accueil il suffit de rajouter /* avant le { puis */ après le } -->
+<!--Et pour réafficher un épisode masqué il suffit d'enlever /* et */ du code associé à l'épisode-->
+<!--/*=Dupond et */=Dupont-->
+<!--J'ai toujours voulu rajouter un signe de vie dans mon code, alors en voici, ici, ailleurs et nul part.-->
+<!--Je vais sérieusement devoir ranger tout ce bordel avant de publier l'annonce de la sortie de la V2.0 (surtout le NSFW) >.>U -->
+
+  <script>
+        const otherComics = [
+      {
+        title: "I Think I Like You VF",
+        subtitle: "Heru & Syd (traduit par CuterKisser)",
+        image: "itily-cover-1.webp",
+        url: "https://ithinkilikeyou.fr/"
+      },
+      {
+        title: "The day we met VF",
+        subtitle: "Falco (traduit par Aki, Aslaue et Jamblond)",
+        image: "day.png",
+        url: "http://pawtoon.fr/The_day_we_met_VF"
+      },
+      {
+        title: "Boo Be Mine VF",
+        subtitle: "celticMW (traduit par Jamblond)",
+        image: "icon.png",
+        url: "https://boobemine.fr/"
+      },
+        {
+        title: "Femboy Fox Maid VF",
+        subtitle: "suitedwolfie (Aucun traducteur)",
+        image: "Femboy_Fox_Maid.png",
+        url: "http://pawtoon.fr/Femboy_Fox_Maid_VF"
+      },
+        {
+        title: "The Absurdist VF",
+        subtitle: "WinterIris42 (Aucun traducteur)",
+        image: "The_Absurdist.jpg",
+        url: "http://pawtoon.fr/The_Absurdist_VF"
+      },
+        {
+        title: "Vaal and Phin VF",
+        subtitle: "quavernsfw (Aucun traducteur)",
+        image: "Vaal_and_Phin.jpg",
+        url: "http://pawtoon.fr/Vaal_and_Phin_VF"
+      },
+      {
+        title: "Love of mine VF",
+        subtitle: "ArtsyClaws (Aucun traducteur)",
+        image: "loveofmine.png",
+        url: "http://pawtoon.fr/Love_of_mine_VF"
+      },
+      {
+        title: "The Angel in the Forest VF",
+        subtitle: "Yinller (Aucun traducteur)",
+        image: "Angel-forest-cover.jpg",
+        url: "http://pawtoon.fr/The_Angel_in_the_Forest_VF"
+      },
+      {
+        title: "Duncan and Eddie VF",
+        subtitle: "doginacafe (traduction par Nuageur, à poursuivre)",
+        image: "DnE-cover.png",
+        url: "http://pawtoon.fr/Duncan_and_Eddie_VF"
+      },
+      {
+        title: "I Do My Bully's Homework VF",
+        subtitle: "Smiles *OLD*  (Aucun traducteur)",
+        image: "bully.png",
+        url: "http://pawtoon.fr/I_Do_My_Bully's_Homework_VF"
+      },
+     {
+        title: "Furscience.fr",
+        subtitle: "Furscience VF - PROJET NON OFFICIEL",
+        image: "icon-website.webp",
+        url: "Furscience.fr"
+      },
+      {
+        title: "Bientôt",
+        subtitle: "D'autres projets seront ajoutés à cette liste au cours du mois. Plus d'infos sur le groupe Discord et mon profil FurAffinity.",
+        image: "work-in-progress.png",
+        url: "https://www.furaffinity.net/user/jamblond"
+      }      
+    ];
+
+    const grid = document.getElementById('comics-grid');
+
+    otherComics.forEach(comic => {
+      const card = document.createElement('a');
+      card.href = comic.url;
+      card.target = comic.url.startsWith('http') ? "_blank" : "_self";
+      card.className = "comic-card";
+
+      card.innerHTML = `
+        <img src="${comic.image}" alt="${comic.title}" loading="lazy" class="responsive">
+        <div class="comic-info">
+          <div class="comic-title">${comic.title}</div>
+          <div class="comic-subtitle">${comic.subtitle}</div>
+        </div>
+      `;
+
+      grid.appendChild(card);
+    });
+  </script>
+</body>
+</html>
