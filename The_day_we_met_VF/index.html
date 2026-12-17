@@ -59,26 +59,17 @@ Send me a screenshot of this page (on Telegram t.me/jamblondletaidum or @jamblon
   <meta property="og:title" content="The day we met - VF">
   <meta property="og:site_name" content="The day we met VF">
   <meta property="og:description" content="The day we met - Webcomic BL par Falco traduit en français. The day we met FR">
-  <meta property="og:image" content="favsky.svg">
+  <meta property="og:image" content="favicon.ico">
   <meta property="og:url" content="https://pawtoon.fr/The_day_we_met_VF">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="The day we met - FR">
   <meta name="twitter:description" content="The day we met - Webcomic BL par Falco traduit en français. The day we met FR">
-  <meta name="twitter:image" content="favsky.svg">
+  <meta name="twitter:image" content="favicon.ico">
   <link rel="canonical" href="http://pawtoon.fr/The_day_we_met_VF">
 
   <!-- Favicon / Apple icons -->
-  <link rel="icon" href="favsky.svg" type="image/svg+xml">
-  <link rel="icon" sizes="16x16" href="favsky-16x16.png">
-  <link rel="icon" sizes="32x32" href="favsky-32x32.png">
-  <link rel="icon" sizes="48x48" href="favsky-48x48.png">
-  <link rel="icon" sizes="64x64" href="favsky-64x64.png">
-  <link rel="icon" sizes="96x96" href="favsky-96x96.png">
-  <link rel="icon" sizes="128x128" href="favsky-128x128.png">
-  <link rel="icon" sizes="256x256" href="favsky-256x256.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="favsky-180x180.png">
-
+  <link rel="icon" href="favicon.ico" type="image/svg+xml">
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- CSS global -->
@@ -153,8 +144,8 @@ Send me a screenshot of this page (on Telegram t.me/jamblondletaidum or @jamblon
 
         const card=document.createElement('button'); card.className='episode-card'; card.setAttribute('data-ep', ep.value);
         const number=document.createElement('div'); number.className='ep-number'; number.textContent=num;
-        const img=document.createElement('img'); img.className='episode-img'; img.src=ep.preview||'favsky-256x256.png';
-        img.onerror=()=>{ img.src='favsky-256x256.png'; img.style.objectFit='contain'; img.style.padding='24px'; img.style.background='transparent'; };
+        const img=document.createElement('img'); img.className='episode-img'; img.src=ep.preview||'favicon.ico';
+        img.onerror=()=>{ img.src='favicon.ico'; img.style.objectFit='contain'; img.style.padding='24px'; img.style.background='transparent'; };
         const titleDiv=document.createElement('div'); titleDiv.className='episode-title'; titleDiv.textContent=ep.text;
 
         card.appendChild(number);
