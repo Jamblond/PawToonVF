@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PawToon - Comics Furry en Français - Maintenance en cours !</title>
+  <title>PawToon - Comics Furry NSFW en Français - Page en cours de développement !</title>
   <meta name="description" content="Comics Furry Anglais traduits en Français par la communauté. https://pawtoon.fr">
 
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="base.css" />
-  <link rel="stylesheet" href="theme-neon.css" />
+  <link rel="stylesheet" href="theme-no.css" />
   <link rel="icon" type="image/x-icon" href="favicon.ico">
 
   <style>
@@ -192,100 +192,44 @@
   </header>
 
 <!--Message de maintenance s'active/se désactive ici-->
-  <p style="background-color:#ffbb02;">Une mise à jour du contenu du serveur est en cours, certains liens
+<!--  <p style="background-color:#ffbb02;">Une mise à jour du contenu du serveur est en cours, certains liens
   peuvent ne plus fonctionner pour une courte durée.
   <br>Fin de la mise à jour : Vendredi 17 Décembre 2026, 16h00 UTC Paris</br>
 <br>Merci pour votre compréhension.
-<br>- Jamblond (administrateur Pawtoon.fr)</br></br></p>
+<br>- Jamblond (administrateur Pawtoon.fr)</br></br></p> -->
   
   <main>
     <div class="comics-grid" id="comics-grid"></div>
   </main>
 
   <footer><small>© 2025–2027 CuterKisser. Tous droits réservés. Template utilisé sous licence personnelle accordée uniquement à <a href="https://github.com/Jamblond/PawToonVF#--jamblond">Jamblond. À propos du projet.</a></small></footer>
-<!-- Vous ne trouverez pas de traces d'Half-Life 3 (ni de de GTA VI) ici. Il s'agit des épisodes affichés sur la page d'accueil.-->
-<!-- *Edit: Zut la blague de "we got ... before GTA VI" ne marche plus, :_( -->
-<!--Pourquoi je raconte ma vie dans les commentaires des fichiers de config de mes projets ?-->
-<!--Pour "archiver" (cacher) un épisode de la page d'accueil il suffit de rajouter /* avant le { puis */ après le } -->
-<!--Et pour réafficher un épisode masqué il suffit d'enlever /* et */ du code associé à l'épisode-->
-<!--/*=Dupond et */=Dupont-->
-<!--J'ai toujours voulu rajouter un signe de vie dans mon code, alors en voici, ici, ailleurs et nul part.-->
-<!--Je vais sérieusement devoir ranger tout ce bordel avant de publier l'annonce de la sortie de la V2.0 (surtout le NSFW) >.>U -->
 
   <script>
         const otherComics = [
-      {
-        title: "I Think I Like You VF",
-        subtitle: "Heru & Syd (traduit par CuterKisser)",
-        image: "itily-cover-1.webp",
-        url: "https://ithinkilikeyou.fr/"
+       {
+        title: "Sabrina Online VF",
+        subtitle: "Eric W. Schwartz (traduction Gilbert Roulot et Jamblond)",
+        image: "SabTitle.png",
+        url: "http://pawtoon.fr/Sabrina_Online_VF"
       },
-      {
-        title: "The day we met VF",
-        subtitle: "Falco (traduit par Aki, Aslaue et Jamblond)",
-        image: "day.png",
-        url: "http://pawtoon.fr/The_day_we_met_VF"
+       {
+        title: "Milaverus VF",
+        subtitle: "Pakopop (Aucun traducteur)",
+        image: "mill.png",
+        url: "http://pawtoon.fr/Milaverus_VF"
       },
-      {
-        title: "Boo Be Mine VF",
-        subtitle: "celticMW (traduit par Jamblond)",
-        image: "icon.png",
-        url: "https://boobemine.fr/"
-      },
-        {
-        title: "Femboy Fox Maid VF",
-        subtitle: "suitedwolfie (Aucun traducteur)",
-        image: "Femboy_Fox_Maid.png",
-        url: "http://pawtoon.fr/Femboy_Fox_Maid_VF"
+       {
+        title: "Weekend VF",
+        subtitle: "Zeta-Haru (traduction à venir)",
+        image: "weekend-cover.png",
+        url: "http://pawtoon.fr/Weekend_VF"
       },
         {
-        title: "The Absurdist VF",
-        subtitle: "WinterIris42 (Aucun traducteur)",
-        image: "The_Absurdist.jpg",
-        url: "http://pawtoon.fr/The_Absurdist_VF"
+        title: "Blades of furry VF",
+        subtitle: "Deya Muniz  (Aucun traducteur)",
+        image: "blades.png",
+        url: "http://pawtoon.fr/Blades_of_Furry_VF"
       },
-        {
-        title: "Vaal and Phin VF",
-        subtitle: "quavernsfw (Aucun traducteur)",
-        image: "Vaal_and_Phin.jpg",
-        url: "http://pawtoon.fr/Vaal_and_Phin_VF"
-      },
-      {
-        title: "Love of mine VF",
-        subtitle: "ArtsyClaws (Aucun traducteur)",
-        image: "loveofmine.png",
-        url: "http://pawtoon.fr/Love_of_mine_VF"
-      },
-      {
-        title: "The Angel in the Forest VF",
-        subtitle: "Yinller (Aucun traducteur)",
-        image: "Angel-forest-cover.jpg",
-        url: "http://pawtoon.fr/The_Angel_in_the_Forest_VF"
-      },
-      {
-        title: "Duncan and Eddie VF",
-        subtitle: "doginacafe (traduction par Nuageur, à poursuivre)",
-        image: "DnE-cover.png",
-        url: "http://pawtoon.fr/Duncan_and_Eddie_VF"
-      },
-      {
-        title: "I Do My Bully's Homework VF",
-        subtitle: "Smiles *OLD*  (Aucun traducteur)",
-        image: "bully.png",
-        url: "http://pawtoon.fr/I_Do_My_Bully's_Homework_VF"
-      },
-     {
-        title: "Furscience.fr",
-        subtitle: "Furscience VF - PROJET NON OFFICIEL",
-        image: "icon-website.webp",
-        url: "Furscience.fr"
-      },
-      {
-        title: "Bientôt",
-        subtitle: "D'autres projets seront ajoutés à cette liste au cours du mois. Plus d'infos sur le groupe Discord et mon profil FurAffinity.",
-        image: "work-in-progress.png",
-        url: "https://www.furaffinity.net/user/jamblond"
-      }      
     ];
 
     const grid = document.getElementById('comics-grid');
