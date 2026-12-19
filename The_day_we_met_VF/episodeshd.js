@@ -2,7 +2,7 @@ const episodes = [
     // Ne rien mettre dans le contenu d'une variable s'il n'y a aucune information à lui attribuer !
     // Sinon la page va charger du vide en boucle et risque de faire planter l'ordi ou téléphone du lecteur
     {
-    value: '35.png',
+    value: '35',
     text: "Épilogue",
     description: 'The day we met chaptre 3 épilogue',
     preview: '',
@@ -10,7 +10,7 @@ const episodes = [
     multi: false
     },
     {
-    value: '03-34.png',
+    value: '34.png',
     text: "Page 34",
     description: 'The day we met chaptre 3 Page 34',
     preview: '',
@@ -20,7 +20,7 @@ const episodes = [
     //{ value: '', text: '/\\ Saison 3 /\\', description: 'The day we met Chapitre 3', disabled: true }, 
     { value: '', text: '/\\ Chapitre 3 /\\', description: 'The day we met Chapitre 3', disabled: true }, 
     {
-    value: '02-29.png',
+    value: '29.png',
     text: "Page 29",
     description: 'The day we met chaptre 2 Page 29',
     preview: 'preview/chap02/02-029 preview.png',
@@ -28,7 +28,7 @@ const episodes = [
     multi: false
     },
     {
-    value: '02-28.png',
+    value: '28.png',
     text: "Page 28",
     description: 'The day we met chaptre 2 Page 28',
     preview: 'preview/chap02/02-028 preview.png',
