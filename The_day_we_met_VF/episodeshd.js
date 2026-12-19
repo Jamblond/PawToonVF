@@ -2,7 +2,7 @@ const episodes = [
     // Ne rien mettre dans le contenu d'une variable s'il n'y a aucune information à lui attribuer !
     // Sinon la page va charger du vide en boucle et risque de faire planter l'ordi ou téléphone du lecteur
     {
-    value: '03-35.png',
+    value: '35.png',
     text: "Épilogue",
     description: 'The day we met chaptre 3 épilogue',
     preview: '',
