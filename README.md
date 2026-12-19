@@ -1,5 +1,8 @@
 # PawToonVF
-PawToon est un projet indépendant créé et maintenus par des traducteurs et développeurs bénévoles depuis Octobre 2026. Nous traduissons différents Comics Furry (SFW & [NSFW](https://pawtoon.fr/nsfw)) que trouvons via [différentes sources]()
+PawToon est un projet indépendant créé et maintenus par des traducteurs bénévoles depuis Octobre 2026. Nous traduissons différents Comics Furry (SFW & [NSFW](https://pawtoon.fr/nsfw)) que nous trouvons [via nos différentes sources](README.md#nos-sources-) disponible à la fin de cette page.
+
+Nous demandons **TOUJOURS** l'autorisation à l'auteur-artiste du comic avant de publier son comic sur ce site et ceux-ci seront **TOUJOURS** crédités.
+Si vous constatez une erreur dans l'une de nos traductions et/ou sur cette page vous pouvez nous l'indiquer via [notre groupe Telegram](https://t.me/s/pawtoon), [Discord](https://discord.gg/QubjngQPgf) ou encore via un [ticket](https://github.com/Jamblond/PawToonVF/issues). 
 
 ## Traducteurs :
 ### - Aki
@@ -8,6 +11,7 @@ Traducteur de [The day we met](http://pawtoon.fr/The_day_we_met_VF) avec Aslaue
 [@arcvoyage5233 sur TikTok](https://tiktok.com/@arcvoyage5233)
 > `A rejoins le projet en Octobre 2026`
 <img width="256" height="256" alt="Photo de profil Aki (issue de la série...)" src="https://github.com/user-attachments/assets/3b109613-cff4-41d8-b6ee-4330ac0f725d" />
+
 
 ### - Aslaue
 Traducteur de [The day we met](http://pawtoon.fr/The_day_we_met_VF) avec Aki
@@ -30,15 +34,23 @@ Créateur, administrateur, développeur, modérateur, Community Manager, traduct
 <img width="256" height="256" alt="Jamblondletaidum" src="https://github.com/user-attachments/assets/361b7ad5-2258-476b-9fb7-f27ae610e8e6" />
 </a>
 
+
 ## Notre fonctionnement :
 ### Utilisation de l'I.A. Générative :
+
 <a href="https://commons.wikimedia.org/wiki/File:No_AI_Sign.svg" title="Michael Kolesidis, CC BY-SA 4.0, via Wikimedia Commons"><img width="128" height="128" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/No_AI_Sign.svg/960px-No_AI_Sign.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/No_AI_Sign.svg/250px-No_AI_Sign.svg.png"></a>
-L'utilisation de l'ia est interdite dans ce projet.
+
+L'utilisation de l'ia est interdite dans ce projet. Nous n'utilisons aucun service d'Intelligence Artificielle Générative ("I.A.-Gén.") que ce soit pour la traductions des textes, le développement de ce site ou autre. La collaboration et l'échange sont au cœur de ce projet, de plus, l'usage de dictionnaire en ligne tels que [WordReference.com](https://wordreference.com/fren/) ou [Wiktionary](https://en.wiktionary.org/wiki/Wiktionary:Main_Page) sont fortement encouragés.
 
 <a href="https://commons.wikimedia.org/wiki/File:No_AI_Sign.svg">Michael Kolesidis</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
 
+
 ### Nos sources :
 - **Webtoons**
+- **e926.net**
+- **YouTube**
+  - [Yxillo](https://www.youtube.com/playlist?list=PL7zBZMHeg5qRhQQTs0BvHT5LdI683NVIv)
+  - [MyntyPaws](www.youtube.com/@myntypaws)
 
 ## Liens vers nos réseaux :
 - **📌 [Telegram ](https://t.me/Pawtoon)** (Application sur laquelle nous sommes le plus actif)
@@ -58,6 +70,7 @@ L'utilisation de l'ia est interdite dans ce projet.
 - **Webtoons**
 - Instagram ***Bientôt abandonné !***
 
+
 ## Prochaines publications :
 
 
@@ -65,13 +78,15 @@ L'utilisation de l'ia est interdite dans ce projet.
 `[TODO: Compléter + de détails]`
 Disposer d'un compte **[GitHub](https://github.com/signup)**
 
-
 ### Rôles disponibles :
-- Traduction
-- développement,
+- Traduction,
+- Développement,
 - Relecture,
-- modération/admin,
+- Modération/admin,
 - Un autre rôle ??
+
+>[!NOTE]
+> Une fiche résumé pour chaque rôle est actuellement en cours de rédaction pour les nouveaux membres qui souhaiteraient rejoindre le projet.
 
 ### Prochaines mises à jour/TODO :
 - Ajouter un aperçu (courte description affiché sous le lien) pour chaque série avec la balise HTML " `<meta>`
