@@ -40,9 +40,12 @@ Créateur, administrateur, développeur, modérateur, Community Manager, traduct
 
 <a href="https://commons.wikimedia.org/wiki/File:No_AI_Sign.svg" title="Michael Kolesidis, CC BY-SA 4.0, via Wikimedia Commons"><img width="128" height="128" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/No_AI_Sign.svg/960px-No_AI_Sign.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/No_AI_Sign.svg/250px-No_AI_Sign.svg.png"></a>
 
+<a href="https://commons.wikimedia.org/wiki/File:No_AI_Sign.svg">Michael Kolesidis</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
 L'utilisation de l'ia est interdite dans ce projet. Nous n'utilisons aucun service d'Intelligence Artificielle Générative ("I.A.-Gén.") que ce soit pour la traductions des textes, le développement de ce site ou autre. La collaboration et l'échange sont au cœur de ce projet, de plus, l'usage de dictionnaire en ligne tels que [WordReference.com](https://wordreference.com/fren/) ou [Wiktionary](https://en.wiktionary.org/wiki/Wiktionary:Main_Page) sont fortement encouragés.
 
-<a href="https://commons.wikimedia.org/wiki/File:No_AI_Sign.svg">Michael Kolesidis</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
 
 
 ### Nos sources :
@@ -50,7 +53,7 @@ L'utilisation de l'ia est interdite dans ce projet. Nous n'utilisons aucun servi
 - **e926.net**
 - **YouTube**
   - [Yxillo](https://www.youtube.com/playlist?list=PL7zBZMHeg5qRhQQTs0BvHT5LdI683NVIv)
-  - [MyntyPaws](www.youtube.com/@myntypaws)
+  - [MyntyPaws](https://www.youtube.com/@myntypaws)
 
 ## Liens vers nos réseaux :
 - **📌 [Telegram ](https://t.me/Pawtoon)** (Application sur laquelle nous sommes le plus actif)
@@ -72,7 +75,7 @@ L'utilisation de l'ia est interdite dans ce projet. Nous n'utilisons aucun servi
 
 
 ## Prochaines publications :
-
+...
 
 ## Contribuer au projet Pawtoon :
 `[TODO: Compléter + de détails]`
