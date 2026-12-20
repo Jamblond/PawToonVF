@@ -1,5 +1,5 @@
 # PawToonVF
-PawToon est un projet indépendant créé et maintenus par des traducteurs bénévoles depuis Octobre 2026. Nous traduissons différents Comics Furry (SFW & [NSFW](https://pawtoon.fr/nsfw)) que nous trouvons [via nos différentes sources](README.md#nos-sources-) disponible à la fin de cette page.
+PawToon est un projet indépendant créé et maintenus par des traducteurs bénévoles depuis Octobre 2026. Nous traduissons différents Comics Furry (SFW & [NSFW](https://pawtoon.fr/NSFW)) que nous trouvons [via nos différentes sources](README.md#nos-sources-) disponible à la fin de cette page.
 
 Nous demandons **TOUJOURS** l'autorisation à l'auteur-artiste du comic avant de publier son comic sur ce site et ceux-ci seront **TOUJOURS** crédités.
 Si vous constatez une erreur dans l'une de nos traductions et/ou sur cette page vous pouvez nous l'indiquer via [notre groupe Telegram](https://t.me/s/pawtoon), [Discord](https://discord.gg/QubjngQPgf) ou encore via un [ticket](https://github.com/Jamblond/PawToonVF/issues). 
