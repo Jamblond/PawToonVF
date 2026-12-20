@@ -63,8 +63,17 @@ L'utilisation de l'ia est interdite dans ce projet. Nous n'utilisons aucun servi
 
 - **Bluesky**
 - **DeviantArt**
-- **Serveur Discord officiel**
+- **[Serveur Discord officiel](https://discord.gg/yVTfVaYpC)**
+<!-- Remplacer Discord par notre propre logo. -->
+<a href="https://discord.gg/yVTfVaYpC">
+  <img width="128" height="128" alt="Discord-Symbol-Purple_svg" src="Discord-Symbol-Blurple.svg" />
+</a>
+
 - **[FurAffinity](https://www.furaffinity.net/journals/jamblond)**
+<a href="https://www.furaffinity.net/journals/jamblond">
+  <img width="256" height="256" alt="FurAffinity-logo-rainbow-2026.png" src="FurAffinity-logo-2026.png" />
+</a>
+
 - **FurryNetwork**
 - **Mastodon**
 - **SoFurry**
@@ -78,7 +87,7 @@ L'utilisation de l'ia est interdite dans ce projet. Nous n'utilisons aucun servi
 ...
 
 ## Contribuer au projet Pawtoon :
-`[TODO: Compléter + de détails]`
+<!-- TODO: Compléter + de détails. -->
 Disposer d'un compte **[GitHub](https://github.com/signup)**
 
 ### Rôles disponibles :
