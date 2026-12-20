@@ -6,7 +6,7 @@ const episodes = [
     text: "Épilogue",
     description: 'The day we met chaptre 3 épilogue',
     preview: '',
-    url: ['03-35.webp'],
+    url: ['03-35.png'],
     multi: false
     },
     {
@@ -14,7 +14,7 @@ const episodes = [
     text: "Page 34",
     description: 'The day we met chaptre 3 Page 34',
     preview: '',
-    url: ['03-34.webp'],
+    url: ['03-34.png'],
     multi: false
     },
     //{ value: '', text: '/\\ Saison 3 /\\', description: 'The day we met Chapitre 3', disabled: true }, 
@@ -23,224 +23,224 @@ const episodes = [
     value: '29',
     text: "Page 29",
     description: 'The day we met chaptre 2 Page 29',
-    preview: 'preview/chap02/02-029 preview.webp',
-    url: ['02-29.webp'],
+    preview: 'preview/chap02/02-029 preview.png',
+    url: ['02-29.png'],
     multi: false
     },
     {
     value: '28',
     text: "Page 28",
     description: 'The day we met chaptre 2 Page 28',
-    preview: 'preview/chap02/02-028 preview.webp',
-    url: ['02-28.webp'],
+    preview: 'preview/chap02/02-028 preview.png',
+    url: ['02-28.png'],
     multi: false
     },
     {
     value: '27',
     text: "Page 27",
     description: 'The day we met chaptre 2 Page 27',
-    preview: 'preview/chap02/02-027 preview.webp',
-    url: ['02-27.webp'],
+    preview: 'preview/chap02/02-027 preview.png',
+    url: ['02-27.png'],
     multi: false
     },
     {
     value: '26',
     text: "Page 26",
     description: 'The day we met chaptre 2 Page 26',
-    preview: 'preview/chap02/02-026 preview.webp',
-    url: ['02-26.webp'],
+    preview: 'preview/chap02/02-026 preview.png',
+    url: ['02-26.png'],
     multi: false
     },
     {
     value: '25',
     text: "Page 25",
     description: 'The day we met chaptre 2 Page 25',
-    preview: 'preview/chap02/02-025 preview.webp',
-    url: ['02-25.webp'],
+    preview: 'preview/chap02/02-025 preview.png',
+    url: ['02-25.png'],
     multi: false
     },
     {
     value: '24',
     text: "Page 24",
     description: 'The day we met chaptre 2 Page 24',
-    preview: 'preview/chap02/02-024 preview.webp',
-    url: ['02-24.webp'],
+    preview: 'preview/chap02/02-024 preview.png',
+    url: ['02-24.png'],
     multi: false
      },
     {
     value: '23',
     text: "Page 23",
     description: 'The day we met chaptre 2 Page 23',
-    preview: 'preview/chap02/02-023 preview.webp',
-    url: ['02-23.webp'],
+    preview: 'preview/chap02/02-023 preview.png',
+    url: ['02-23.png'],
     multi: false
     },
     {
     value: '22',
     text: "Page 22",
     description: 'The day we met chaptre 2 Page 22',
-    preview: 'preview/chap02/02-022 preview.webp',
-    url: ['02-22.webp'],
+    preview: 'preview/chap02/02-022 preview.png',
+    url: ['02-22.png'],
     multi: false
     },
     {
     value: '21',
     text: "Page 21",
     description: 'The day we met chaptre 2 Page 21',
-    preview: 'preview/chap02/02-021 preview.webp',
-    url: ['02-21.webp'],
+    preview: 'preview/chap02/02-021 preview.png',
+    url: ['02-21.png'],
     multi: false
     },    
     {
     value: '20',
     text: "Page 20",
     description: 'The day we met chaptre 2 Page 20',
-    preview: 'preview/chap02/02-020 preview.webp',
-    url: ['02-020.webp'],
+    preview: 'preview/chap02/02-020 preview.png',
+    url: ['02-020.png'],
     multi: false
     },
     {
     value: '19',
     text: "Page 19",
     description: 'The day we met chaptre 2 Page 19',
-    preview: 'preview/chap02/02-019 preview.webp',
-    url: ['02-019.webp'],
+    preview: 'preview/chap02/02-019 preview.png',
+    url: ['02-019.png'],
     multi: false
     },
     {
     value: '18',
     text: "Page 18",
     description: 'The day we met chaptre 2 Page 18',
-    preview: 'preview/chap02/02-018 preview.webp',
-    url: ['02-018.webp'],
+    preview: 'preview/chap02/02-018 preview.png',
+    url: ['02-018.png'],
     multi: false
     },
     {
     value: '17',
     text: "Page 17",
     description: 'The day we met chaptre 2 Page 17',
-    preview: 'preview/chap02/02-017 preview.webp',
-    url: ['02-017.webp'],
+    preview: 'preview/chap02/02-017 preview.png',
+    url: ['02-017.png'],
     multi: false
     },
     {
     value: '16',
     text: "Page 16",
     description: 'The day we met chaptre 2 Page 16',
-    preview: 'preview/chap02/02-016 preview.webp',
-    url: ['02-016.webp'],
+    preview: 'preview/chap02/02-016 preview.png',
+    url: ['02-016.png'],
     multi: false
     },
     {
     value: '15',
     text: "Page 15",
     description: 'The day we met chaptre 2 Page 15',
-    preview: 'preview/chap02/02-015 preview.webp',
-    url: ['02-015.webp'],
+    preview: 'preview/chap02/02-015 preview.png',
+    url: ['02-015.png'],
     multi: false
     },
     {
     value: '14',
     text: "Page 14",
     description: 'The day we met chaptre 2 Page 14',
-    preview: 'preview/chap02/02-014 preview.webp',
-    url: ['02-014.webp'],
+    preview: 'preview/chap02/02-014 preview.png',
+    url: ['02-014.png'],
     multi: false
     },
     {
     value: '13',
     text: "Page 13",
     description: 'The day we met chaptre 2 Page 13',
-    preview: 'preview/chap02/02-013 preview.webp',
-    url: ['02-013.webp'],
+    preview: 'preview/chap02/02-013 preview.png',
+    url: ['02-013.png'],
     multi: false
     },
     {
     value: '12',
     text: "Page 12",
     description: 'The day we met chaptre 2 Page 12',
-    preview: 'preview/chap02/02-012 preview.webp',
-    url: ['02-012.webp'],
+    preview: 'preview/chap02/02-012 preview.png',
+    url: ['02-012.png'],
     multi: false
     },
     {
     value: '11',
     text: "Page 11",
     description: 'The day we met chaptre 2 Page 11',
-    preview: 'preview/chap02/02-011 preview.webp',
-    url: ['02-011.webp'],
+    preview: 'preview/chap02/02-011 preview.png',
+    url: ['02-011.png'],
     multi: false
     },
     {
     value: '10',
     text: "Page 10",
     description: 'The day we met chaptre 2 Page 10',
-    preview: 'preview/chap02/02-010 preview.webp',
-    url: ['02-010.webp'],
+    preview: 'preview/chap02/02-010 preview.png',
+    url: ['02-010.png'],
     multi: false
     },
     {
     value: '09',
     text: "Page 9",
     description: 'The day we met chaptre 2 Page 9',
-    preview: 'preview/chap02/02-09 preview.webp',
-    url: ['02-09.webp'],
+    preview: 'preview/chap02/02-09 preview.png',
+    url: ['02-09.png'],
     multi: false
     },
     {
     value: '08',
     text: "Page 8",
     description: 'The day we met chaptre 2 Page 8',
-    preview: 'preview/chap02/02-08 preview.webp',
-    url: ['02-08.webp'],
+    preview: 'preview/chap02/02-08 preview.png',
+    url: ['02-08.png'],
     multi: false
     },
     {
     value: '07',
     text: "Page 7",
     description: 'The day we met chaptre 2 Page 7',
-    preview: 'preview/chap02/02-07 preview.webp',
-    url: ['02-07.webp'],
+    preview: 'preview/chap02/02-07 preview.png',
+    url: ['02-07.png'],
     multi: false
     },
     {
     value: '06',
     text: "Page 6",
     description: 'The day we met chaptre 2 Page 6',
-    preview: 'preview/chap02/02-06 preview.webp',
-    url: ['02-06.webp'],
+    preview: 'preview/chap02/02-06 preview.png',
+    url: ['02-06.png'],
     multi: false
     },
     {
     value: '05',
     text: "Page 5",
     description: 'The day we met chaptre 2 Page 5',
-    preview: 'preview/chap02/02-05 preview.webp',
-    url: ['02-05.webp'],
+    preview: 'preview/chap02/02-05 preview.png',
+    url: ['02-05.png'],
     multi: false
     },
     {
     value: '04',
     text: "Page 4",
     description: 'The day we met chaptre 2 Page 4',
-    preview: 'preview/chap02/02-04 preview.webp',
-    url: ['02-04.webp'],
+    preview: 'preview/chap02/02-04 preview.png',
+    url: ['02-04.png'],
     multi: false
     },
     {
     value: '03',
     text: "Page 3",
     description: 'The day we met chaptre 2 Page 3',
-    preview: 'preview/chap02/02-03 preview.webp',
-    url: ['02-03.webp'],
+    preview: 'preview/chap02/02-03 preview.png',
+    url: ['02-03.png'],
     multi: false
     },
     {
     value: '02',
     text: "Page 2",
     description: 'The day we met chaptre 2 Page 2',
-    preview: 'preview/chap02/02-02 preview.webp',
-    url: ['02-02.webp'],
+    preview: 'preview/chap02/02-02 preview.png',
+    url: ['02-02.png'],
     multi: false
     },
     {
