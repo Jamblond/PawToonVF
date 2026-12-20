@@ -43,6 +43,7 @@ Créateur, administrateur, développeur, modérateur, Community Manager, traduct
 - Vaal and Phin par QuaverNSFW (comic SFW)
 - Love of mine par ArtsyClaws
 - Duncan and Eddie doginacafe
+- [@GotYourEyes_xd sur Twitter](https://x.com/GotYourEyes_xd)
 
 ### NSFW :
 - [Weekend](https://www.furaffinity.net/user/zeta-haru/) par Zeta-Haru
