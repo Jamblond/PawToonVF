@@ -20,7 +20,7 @@ Traducteur de [The day we met](http://pawtoon.fr/The_day_we_met_VF) avec Aki
 
 
 ### - CuterKisser
-Traducteur de I Think I Like [ithinkilikeyou.fr](https://ithinkilikeyou.fr), développeur de l'interface (design) Pawtoon.fr
+Traducteur de I Think I Like [ithinkilikeyou.fr](https://ithinkilikeyou.fr), développeur de l'interface (design) et du code source de Pawtoon.fr
 
 <img width="256" height="256" alt="Photo de profil CuterKisser" src="https://github.com/user-attachments/assets/e29fcf92-26bb-480f-8849-511084243429" />
 
@@ -70,6 +70,7 @@ L'utilisation de l'ia est interdite dans ce projet. Nous n'utilisons aucun servi
 </a>
 
 - **[FurAffinity](https://www.furaffinity.net/journals/jamblond)**
+
 <a href="https://www.furaffinity.net/journals/jamblond">
   <img width="256" height="256" alt="FurAffinity-logo-rainbow-2026.png" src="FurAffinity-logo-2026.png" />
 </a>
@@ -95,13 +96,16 @@ Disposer d'un compte **[GitHub](https://github.com/signup)**
 - Développement,
 - Relecture,
 - Modération/admin,
+- Community Manager, 
 - Un autre rôle ??
 
 >[!NOTE]
-> Une fiche résumé pour chaque rôle est actuellement en cours de rédaction pour les nouveaux membres qui souhaiteraient rejoindre le projet.
+> Une fiche résumé pour chaque rôle est actuellement en cours de rédaction pour les nouveaux membres qui souhaiteraient rejoindre le projet. Un paerçu de ce document peut être consulté sur [RÔLES.md](/RÔLES.md)
 
 ### Prochaines mises à jour/TODO :
-- Ajouter un aperçu (courte description affiché sous le lien) pour chaque série avec la balise HTML " `<meta>`
-- Donner un code couleur aux séries en fonction de leurs traductions
+- [X] Ajouter un aperçu (courte description affiché sous le lien) pour chaque série avec la balise HTML `<meta>`
+- [ ] Donner un code couleur aux séries en fonction de leurs traductions
+- [ ] Convertir chaque miniatures & épisodes en .WebP **automatiquement** 
 
+<!--<h1>Vous consultez une page d'un comic qui n'est pas encore disponible en Français</h1>-->
 > <sub>**Serveurs fournis par GitHub**</sub>
