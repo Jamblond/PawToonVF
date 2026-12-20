@@ -247,8 +247,8 @@ const episodes = [
     value: '01',
     text: "Page 1",
     description: 'The day we met chaptre 2 Page 1',
-    preview: 'preview/chap02/02-01 preview.webp',
-    url: ['02-01.webp'],
+    preview: 'preview/chap02/02-01 preview.jpg',
+    url: ['02-01.jpg'],
     multi: false
     },
     { value: '', text: '/\\ Chapitre 2 /\\', description: 'The day we met Chapitre 2', disabled: true }, 
