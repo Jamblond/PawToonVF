@@ -34,6 +34,23 @@ Créateur, administrateur, développeur, modérateur, Community Manager, traduct
 <img width="256" height="256" alt="Jamblondletaidum" src="https://github.com/user-attachments/assets/361b7ad5-2258-476b-9fb7-f27ae610e8e6" />
 </a>
 
+## Prochaines traductions :
+**La liste ci-dessous n'est pas une garantie que ces séries seront traduites à l'avenir, il s'agit d'une liste des auteurs que nous devons contacter pour leur demander leur autorisation.**
+### SFW :
+- [Boys and bro](https://t.co/mk8jR32suu) par [@Kurarifox sur Twitter](https://x.com/Kurarifox)
+- [Femboy Fox Maid](https://e621.net/pools/43174) par [SuitedWolf sur Twitter](https://x.com/SuitedWolf)
+- [The Absurdist](https://www.webtoons.com/en/canvas/the-absurdist/list?title_no=1170785) par [WinterIris42 sur Twitter](https://x.com/Winteriris42)
+- Vaal and Phin par QuaverNSFW (comic SFW)
+- Love of mine par ArtsyClaws
+- Duncan and Eddie doginacafe
+
+### NSFW :
+- [Weekend](https://www.furaffinity.net/user/zeta-haru/) par Zeta-Haru
+- [Milaverus](https://milaverus.itch.io/) par Milaverus (L'auteur et la série ont le même nom)
+- Blades of furry par Deya Muniz et Emily Erdos
+
+### Prochaines publications
+...
 
 ## Notre fonctionnement :
 ### Utilisation de l'I.A. Générative :
@@ -82,10 +99,6 @@ L'utilisation de l'ia est interdite dans ce projet. Nous n'utilisons aucun servi
 - **Weasyl**
 - **Webtoons**
 - Instagram ***Bientôt abandonné !***
-
-
-## Prochaines publications :
-...
 
 ## Contribuer au projet Pawtoon :
 <!-- TODO: Compléter + de détails. -->
