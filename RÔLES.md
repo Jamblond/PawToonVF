@@ -32,11 +32,24 @@ Il est possible de mettre plusieurs fichiers dans cette valeur si les dimensions
 
 <!--Chaque fichier doit être publié au format .webp pour que la page soit la plus rapide à charger, y compris les préviex (miniatures des épisodes dans le menu)-->
 
+### Commandes Linux indispensables
+- `convert [input.png] [output.webp]` [image manipulation and format conversion](https://linuxcommandlibrary.com/man/convert)
+
+Les images qui ne sont pas au format .webp doivent être converties. Cette commande permet de traduire toutes les images .png en .webp se trouvant dans un même dossier.
+
+- ` for file in *.webp; do mv "$file" "`**preview_**`$file"; done; ` [Add a prefix](https://gist.github.com/aprossi/8880b59c3f52a6ad5ff43b8696f24717#add-a-prefix)
+
+- 
+Cette commande permet d'ajouter << **preview_** >> devant le nom de chaque fichier .webp présent dans un dossier.
+
+### Outils :
+- [GIMP](https://gimp.org)
+
 ## Modérateur/Administrateur :
 
 ## Community Manager :
 Le rôle du Community Manager consiste à publier des posts sur différentes plateformes lorsqu'un nouvel épisode est publié sur le site.
-Outils :
+### Outils :
 - [PostyBirb](https://www.postybirb.com/)
 - Discord
 - Telegram
