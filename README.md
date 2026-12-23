@@ -91,6 +91,8 @@ L'utilisation de l'ia est interdite dans ce projet. Nous n'utilisons aucun servi
 <a href="https://www.furaffinity.net/journals/jamblond">
   <img width="256" height="256" alt="FurAffinity-logo-rainbow-2026.png" src="FurAffinity-logo-2026.png" />
 </a>
+<!-- La raison pour laquelle l'affichage du logo est un peu bizarre, pas exactement aligné à gauche, est que même si le logo de k'empreinte colorée est au sein d'un carré, il y a deux bordures verticales sur les côtés gauche et droite qui sont conservées, malgré l'indication width/height="256". => il faudrait crop le fichier. à voir si on veut prendre le temps de faire ça -->
+
 
 - **FurryNetwork**
 - **Mastodon**
