@@ -88,7 +88,6 @@ L'utilisation de l'ia est interdite dans ce projet. Nous n'utilisons aucun servi
 </a>
 
 - **[FurAffinity](https://www.furaffinity.net/journals/jamblond)**
-
 <a href="https://www.furaffinity.net/journals/jamblond">
   <img width="256" height="256" alt="FurAffinity-logo-rainbow-2026.png" src="FurAffinity-logo-2026.png" />
 </a>
