@@ -17,6 +17,30 @@ const episodes = [
     url: ['03-34.webp'],
     multi: false
     },
+    {
+    value: '33',
+    text: "Page 33",
+    description: 'The day we met chaptre 3 Page 33',
+    preview: '',
+    url: ['03-33.png'],
+    multi: false
+    },
+    {
+    value: '32',
+    text: "Page 32",
+    description: 'The day we met chaptre 3 Page 32',
+    preview: '',
+    url: ['03-32.png'],
+    multi: false
+    },
+    {
+    value: '31',
+    text: "Page 31",
+    description: 'The day we met chaptre 3 Page 31',
+    preview: '',
+    url: ['03-31.png'],
+    multi: false
+    },
     //{ value: '', text: '/\\ Saison 3 /\\', description: 'The day we met Chapitre 3', disabled: true }, 
     { value: '', text: '/\\ Chapitre 3 /\\', description: 'The day we met Chapitre 3', disabled: true }, 
     {
